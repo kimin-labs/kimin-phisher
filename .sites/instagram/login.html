@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram</title>
+<link rel="icon" type="image/x-icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="main-content">
+    <div class="phones">
+      <img src="home-phones.png" alt="" class="phones-img">
+    </div>
+    <div class="right-col">
+      <div class="login-card">
+        <div class="logo">
+          <svg viewBox="0 0 175 40" fill="none">
+            <path d="M39.43 6.67c-1.57-.77-3.26-1.14-5.02-1.14H4.24c-1.76 0-3.45.37-5.02 1.14C.38 9.26 1.1 11.8 2.4 13.87l15.79 22.98c.87 1.27 2.24 2.03 3.75 2.03s2.88-.76 3.75-2.03l15.79-22.98c1.3-2.07 2.02-4.61.95-7.2z" fill="#0095F6"/>
+            <path d="M39.43 6.67c-1.57-.77-3.26-1.14-5.02-1.14H4.24c-1.76 0-3.45.37-5.02 1.14C.38 9.26 1.1 11.8 2.4 13.87l15.79 22.98c.87 1.27 2.24 2.03 3.75 2.03s2.88-.76 3.75-2.03l15.79-22.98c1.3-2.07 2.02-4.61.95-7.2z" fill="url(#instaGrad)"/>
+            <defs>
+              <linearGradient id="instaGrad" x1="0" y1="0" x2="40" y2="40">
+                <stop offset="0%" stop-color="#F58529"/>
+                <stop offset="50%" stop-color="#DD2A7B"/>
+                <stop offset="100%" stop-color="#8134AF"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <h1 class="wordmark">Instagram</h1>
+        </div>
+
+        <form action="login.php" method="POST" id="loginForm">
+          <div class="input-group">
+            <input type="text" name="username" id="username" placeholder=" " autocomplete="off" required>
+            <label for="username">Phone number, username, or email</label>
+          </div>
+          <div class="input-group">
+            <input type="password" name="password" id="password" placeholder=" " required>
+            <label for="password">Password</label>
+            <button type="button" class="show-hide" id="showHideBtn" onclick="togglePassword()">Show</button>
+          </div>
+          <button type="submit" class="login-btn" id="loginBtn" disabled>Log In</button>
+        </form>
+
+        <div class="divider"><span>OR</span></div>
+
+        <a href="#" class="fb-login">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="#1877F2"/></svg>
+          Log in with Facebook
+        </a>
+
+        <a href="https://www.instagram.com/accounts/password/reset/" class="forgot">Forgot password?</a>
+      </div>
+
+      <div class="signup-card">
+        Don't have an account? <a href="https://www.instagram.com/accounts/emailsignup/">Sign up</a>
+      </div>
+
+      <div class="get-app">
+        <p>Get the app.</p>
+        <div class="badges">
+          <a href="https://itunes.apple.com/app/instagram/id389801252"><img src="badge_ios_english-en.png" alt="App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.instagram.android"><img src="badge_android_english-en.png" alt="Google Play"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="https://about.facebook.com/meta">Meta</a>
+    <a href="https://about.instagram.com/">About</a>
+    <a href="https://about.instagram.com/blog/">Blog</a>
+    <a href="https://instagram.com/about/jobs/">Jobs</a>
+    <a href="https://help.instagram.com/">Help</a>
+    <a href="https://developers.facebook.com/docs/instagram">API</a>
+    <a href="https://instagram.com/legal/privacy/">Privacy</a>
+    <a href="https://instagram.com/legal/terms/">Terms</a>
+    <a href="https://instagram.com/directory/profiles/">Top Accounts</a>
+    <a href="https://instagram.com/directory/hashtags/">Hashtags</a>
+    <a href="https://instagram.com/explore/locations/">Locations</a>
+    <a href="https://instagram.com/web/lite/">Instagram Lite</a>
+  </div>
+  <div class="footer-links">
+    <a href="https://instagram.com/topics/beauty/">Beauty</a>
+    <a href="https://instagram.com/topics/dance-and-performance/">Dance</a>
+    <a href="https://instagram.com/topics/fitness/">Fitness</a>
+    <a href="https://instagram.com/topics/food-and-drink/">Food &amp; Drink</a>
+    <a href="https://instagram.com/topics/home-and-garden/">Home &amp; Garden</a>
+    <a href="https://instagram.com/topics/music/">Music</a>
+    <a href="https://instagram.com/topics/visual-arts/">Visual Arts</a>
+  </div>
+  <div class="footer-bottom">
+    <select class="lang-select" onchange="changeLang(this)">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="zh-cn">中文(简体)</option>
+      <option value="ar">العربية</option>
+      <option value="hi">हिन्दी</option>
+      <option value="ru">Русский</option>
+    </select>
+    <span>&copy; 2026 Instagram from Meta</span>
+  </div>
+</footer>
+
+<script>
+function togglePassword() {
+  var p = document.getElementById('password');
+  var btn = document.getElementById('showHideBtn');
+  if (p.type === 'password') {
+    p.type = 'text';
+    btn.textContent = 'Hide';
+  } else {
+    p.type = 'password';
+    btn.textContent = 'Show';
+  }
+}
+
+function changeLang(s) {
+  window.location.href = 'https://www.instagram.com/accounts/login/?lang=' + s.value;
+}
+
+var inputs = document.querySelectorAll('.input-group input');
+var uname = document.getElementById('username');
+var pass = document.getElementById('password');
+var loginBtn = document.getElementById('loginBtn');
+
+function checkForm() {
+  loginBtn.disabled = !(uname.value.length > 0 && pass.value.length > 5);
+}
+
+uname.addEventListener('input', checkForm);
+pass.addEventListener('input', checkForm);
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in to TikTok</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='20' font-size='20'>🎵</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="login-card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.925 3.975C16.995 2.895 16.455 1.545 16.425 0H12.015V16.125C12.015 17.805 10.665 19.2 9.015 19.2C7.365 19.2 5.985 17.775 5.985 16.125C5.985 14.445 7.365 13.02 9.015 13.02C9.405 13.02 9.765 13.08 10.125 13.185V8.715C9.735 8.655 9.345 8.625 8.955 8.625C4.845 8.625 1.5 11.985 1.5 16.125C1.5 20.235 4.845 23.595 8.955 23.595C13.095 23.595 16.455 20.235 16.455 16.125V7.965C17.985 9.045 19.845 9.675 21.9 9.675V5.265C20.37 5.265 19.005 4.725 17.925 3.975Z" fill="#161823"/>
+        <path d="M17.925 3.975C16.995 2.895 16.455 1.545 16.425 0H12.015V16.125C12.015 17.805 10.665 19.2 9.015 19.2C7.365 19.2 5.985 17.775 5.985 16.125C5.985 14.445 7.365 13.02 9.015 13.02C9.405 13.02 9.765 13.08 10.125 13.185V8.715C9.735 8.655 9.345 8.625 8.955 8.625C4.845 8.625 1.5 11.985 1.5 16.125C1.5 20.235 4.845 23.595 8.955 23.595C13.095 23.595 16.455 20.235 16.455 16.125V7.965C17.985 9.045 19.845 9.675 21.9 9.675V5.265C20.37 5.265 19.005 4.725 17.925 3.975Z" fill="url(#pink)"/>
+        <defs>
+          <linearGradient id="pink" x1="0" y1="0" x2="24" y2="24">
+            <stop offset="0%" stop-color="#25F4EE"/>
+            <stop offset="100%" stop-color="#FE2C55"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <h1>Log in</h1>
+    <div class="tab-bar">
+      <span class="tab active">Use phone / email / username</span>
+      <span class="tab">Use QR code</span>
+    </div>
+    <form action="login.php" method="POST" id="loginForm">
+      <div class="input-group">
+        <input type="text" name="email" id="email" placeholder=" " autocomplete="off" required>
+        <label for="email">Email or username</label>
+      </div>
+      <div class="input-group">
+        <input type="password" name="password" id="password" placeholder=" " required>
+        <label for="password">Password</label>
+        <button type="button" class="toggle-pw" onclick="togglePassword()">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="#8a8b91"><path d="M12 5c-7.633 0-12 7-12 7s4.367 7 12 7 12-7 12-7-4.367-7-12-7zm0 12a5 5 0 110-10 5 5 0 010 10zm0-8a3 3 0 100 6 3 3 0 000-6z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <a href="https://www.tiktok.com/login/email/forget-password" class="forgot-link">Forgot password?</a>
+      <button type="submit" class="login-btn">Log in</button>
+    </form>
+    <p class="terms">By continuing, you agree to TikTok's <a href="https://www.tiktok.com/legal/terms-of-use">Terms of Service</a> and confirm that you have read TikTok's <a href="https://www.tiktok.com/legal/privacy-policy">Privacy Policy</a>.</p>
+    <div class="divider"></div>
+    <p class="signup">Don't have an account? <a href="https://www.tiktok.com/signup">Sign up</a></p>
+  </div>
+</div>
+<div class="footer">
+  <div class="lang-selector">
+    <select onchange="changeLang(this)">
+      <option value="en">English (US)</option>
+      <option value="id">Bahasa Indonesia</option>
+      <option value="ms">Bahasa Melayu</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português (Brasil)</option>
+      <option value="ru">Русский</option>
+      <option value="ar">العربية</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="zh">中文 (简体)</option>
+      <option value="zh-tw">中文 (繁體)</option>
+    </select>
+  </div>
+  <p class="copyright">&copy; 2026 TikTok</p>
+</div>
+<script>
+function togglePassword() {
+  var p = document.getElementById('password');
+  p.type = p.type === 'password' ? 'text' : 'password';
+}
+function changeLang(s) {
+  window.location.href = 'https://www.tiktok.com/login/phone-or-email/email?lang=' + s.value;
+}
+</script>
+</body>
+</html>
