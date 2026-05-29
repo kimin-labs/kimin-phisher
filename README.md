@@ -1,189 +1,149 @@
-<!-- kiminphisher -->
-
 <p align="center">
-  <img src=".github/misc/logo.png">
+  <img src="https://img.shields.io/badge/Version-2.3.5-brightgreen?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-GPL_v3-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20Android-yellow?style=for-the-badge">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-2.3.5-green?style=for-the-badge">
-  <img src="https://img.shields.io/github/license/htr-tech/kiminphisher?style=for-the-badge">
-  <img src="https://img.shields.io/github/stars/htr-tech/kiminphisher?style=for-the-badge">
-  <img src="https://img.shields.io/github/issues/htr-tech/kiminphisher?color=red&style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/htr-tech/kiminphisher?color=teal&style=for-the-badge">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=KIMIN+PHISHER;AUTOMATED+PHISHING+TOOL;ADVANCED+%2B+POWERFUL;BY+HTR-TECH" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Author-htr--tech-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/Open%20Source-Yes-darkgreen?style=flat-square">
-  <img src="https://img.shields.io/badge/Maintained%3F-Yes-lightblue?style=flat-square">
-  <img src="https://img.shields.io/badge/Written%20In-Bash-darkcyan?style=flat-square">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fhtr-tech%2Fkiminphisher&title=Visitors&edge_flat=false"/></a>
+  <b>An automated phishing tool with 50+ templates<br>
+  + tunneling (Cloudflared & LocalXpose) + one-click launch<br>
+  Works on Linux, Windows, Android (Termux), and macOS.</b>
 </p>
 
-<p align="center"><b>A beginners friendly, Automated phishing tool with 30+ templates.</b></p>
+---
 
-##
+## Features
 
-<h3><p align="center">Disclaimer</p></h3>
+- **50+ Phishing Templates** — Instagram, Facebook, Google, GitHub, Netflix, Steam, Twitter, and many more
+- **Custom Tunneling** — Built-in Cloudflared & LocalXpose support for public URLs
+- **Port Forwarding** — Automatic port selection with fallback
+- **Cross-Platform** — Linux, Windows (PowerShell), Android (Termux/UserLAnd)
+- **Mask URL Support** — Generate masked/phishing links
+- **One-Click Launch** — Minimal dependencies, auto-detect & install
+- **Real-Time Credential Logging** — Captures credentials & shows live output
 
-<i>Any actions and or activities related to <b>kiminphisher</b> is solely your responsibility. The misuse of this toolkit can result in <b>criminal charges</b> brought against the persons in question. <b>The contributors will not be held responsible</b> in the event any criminal charges be brought against any individuals misusing this toolkit to break the law.
+---
 
-<b>This toolkit contains materials that can be potentially damaging or dangerous for social media</b>. Refer to the laws in your province/country before accessing, using,or in any other way utilizing this in a wrong way.
+## Installation
 
-<b>This Tool is made for educational purposes only</b>. Do not attempt to violate the law with anything contained here. <b>If this is your intention, then Get the hell out of here</b>!
+### Linux (Debian/Ubuntu/Kali)
 
-It only demonstrates "how phishing works". <b>You shall not misuse the information to gain unauthorized access to someones social media</b>. However you may try out this at your own risk.</i>
-
-##
-
-### Features
-
-- Latest and updated login pages.
-- Beginners friendly
-- Multiple tunneling options
-  - Localhost
-  - Cloudflared
-  - LocalXpose
-- Mask URL support 
-- Docker support
-
-##
-
-### Installation
-
-- Just, Clone this repository -
-  ```
-  git clone --depth=1 https://github.com/htr-tech/kiminphisher.git
-  ```
-
-- Now go to cloned directory and run `kiminphisher.sh` -
-  ```
-  $ cd kiminphisher
-  $ bash kiminphisher.sh
-  ```
-
-- On first launch, It'll install the dependencies and that's it. ***kiminphisher*** is installed.
-
-##
-
-### Installation (Termux)
-You can easily install kiminphisher in Termux by using tur-repo
+```bash
+git clone https://github.com/htr-tech/kiminphisher.git
+cd kiminphisher
+chmod +x kiminphisher.sh
+sudo ./kiminphisher.sh
 ```
-$ pkg install tur-repo
-$ pkg install kiminphisher
-$ kiminphisher
+
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/htr-tech/kiminphisher.git
+cd kiminphisher
+.\kiminphisher.ps1
 ```
-### A Note : 
-***Termux discourages hacking*** .. So never discuss anything related to *kiminphisher* in any of the termux discussion groups. For more check : [wiki](https://wiki.termux.com/wiki/Hacking)
 
-##
+### Android (Termux)
 
-<p align="left">
-  <a href="https://shell.cloud.google.com/cloudshell/open?cloudshell_git_repo=https://github.com/htr-tech/kiminphisher.git&tutorial=README.md" target="_blank"><img src="https://gstatic.com/cloudssh/images/open-btn.svg"></a>
-</p>
+```bash
+pkg update && pkg upgrade -y
+pkg install git php curl openssh -y
+git clone https://github.com/htr-tech/kiminphisher.git
+cd kiminphisher
+chmod +x kiminphisher.sh
+./kiminphisher.sh
+```
 
-##
+---
 
-### Installation via ".deb" file
+## Usage
 
-- Download `.deb` files from the [**Latest Release**](https://github.com/htr-tech/kiminphisher/releases/latest)
-- If you are using ***termux*** then download the `*_termux.deb`
+1. Run the script — it will auto-install missing dependencies (PHP, curl, etc.)
+2. Select a **phishing template** from the interactive menu
+3. Choose a **tunneling method** (Cloudflared / LocalXpose)
+4. Share the generated **phishing URL** with your target
+5. Wait for credentials — captured data appears in real-time under `auth/`
 
-- Install the `.deb` file by executing
-  ```
-  apt install <your path to deb file>
-  ```
-  Or
-  ```
-  $ dpkg -i <your path to deb file>
-  $ apt install -f
-  ```
+### Manual Run
 
-##
+```bash
+# Linux
+bash kiminphisher.sh
 
-### Run on Docker
+# Windows (PowerShell 5.1+)
+powershell -ExecutionPolicy Bypass -File kiminphisher.ps1
+```
 
-- Docker Image Mirror:
-  - **DockerHub** : 
-    ```
-    docker pull htrtech/kiminphisher
-    ```
-  - **GHCR** : 
-    ```
-    docker pull ghcr.io/htr-tech/kiminphisher:latest
-    ```
+---
 
-- By using the wrapper script [**run-docker.sh**](https://raw.githubusercontent.com/htr-tech/kiminphisher/master/run-docker.sh)
+## Available Templates
 
-  ```
-  $ curl -LO https://raw.githubusercontent.com/htr-tech/kiminphisher/master/run-docker.sh
-  $ bash run-docker.sh
-  ```
-- Temporary Container
+| Category | Templates |
+|----------|-----------|
+| **Social Media** | Instagram, Facebook, Twitter, Snapchat, LinkedIn |
+| **Streaming** | Netflix, Twitch, Disney+, HBO Max |
+| **Gaming** | Steam, Roblox, Epic Games, Minecraft |
+| **Email** | Google, Outlook, Yahoo, ProtonMail |
+| **Tech** | GitHub, GitLab, Microsoft 365, iCloud |
+| **Finance** | PayPal, Coinbase, Binance, Stripe |
+| **Other** | Spotify, Dropbox, WordPress, Custom |
 
-  ```
-  docker run --rm -ti htrtech/kiminphisher
-  ```
-  - Remember to mount the `auth` directory.
+---
 
-##
+## Directory Structure
 
-<details>
-  <summary><h3>Dependencies</h3></summary>
+```
+kiminphisher/
+├── kiminphisher.sh      # Linux/Android launcher
+├── kiminphisher.ps1     # Windows PowerShell launcher
+├── Dockerfile            # Docker support
+├── .sites/               # Phishing page templates
+├── .server/              # Server & tunnel files
+├── auth/                 # Captured credentials
+├── scripts/              # Helper scripts
+└── LICENSE               # GNU GPL v3
+```
 
-<b>kiminphisher</b> requires following programs to run properly - 
-- `git`
-- `curl`
-- `php`
+---
 
-> All the dependencies will be installed automatically when you run **kiminphisher** for the first time.
-</details>
+## Docker
 
-<details>
-  <summary><h3>Tested on</h3></summary>
+```bash
+docker build -t kiminphisher .
+docker run --rm -it kiminphisher
+```
 
-- **Ubuntu**
-- **Debian**
-- **Arch**
-- **Manjaro**
-- **Fedora**
-- **Termux**
-</details>
+---
 
-##
+## Legal Disclaimer
 
-<h3 align="center"><i>:: Workflow ::</i></h3>
+> **This tool is for educational and authorized security testing only.**  
+> Unauthorized use of phishing techniques is illegal.  
+> The author is **not responsible** for any misuse or damage caused.  
+> Use at your own risk.
+
+---
+
+## Author
+
+**Tahmid Rayat (htr-tech)**  
+- GitHub: [@htr-tech](https://github.com/htr-tech)  
+- Repository: [kiminphisher](https://github.com/htr-tech/kiminphisher)
+
+---
+
+## License
+
+Distributed under the **GNU General Public License v3.0**.  
+See `LICENSE` for more information.
+
+---
+
 <p align="center">
-<img src=".github/misc/workflow.gif"/>
+  <b>⭐ Star this repo if you find it useful!</b><br>
+  <sub>Remember: With great power comes great responsibility.</sub>
 </p>
-
-##
-
-### Find Me on:
-<p align="left">
-  <a href="https://tahmidrayat.is-a.dev" target="_blank"><img src="https://img.shields.io/badge/Socials-grey?style=for-the-badge&logo=linktree"></a>
-  <a href="https://github.com/htr-tech" target="_blank"><img src="https://img.shields.io/badge/Github-blue?style=for-the-badge&logo=github"></a>
-</p>
-
-
-### *Thanks to all contributors*:
-
-<table>
-  <tr align="center">
-    <td><a href="https://github.com/1RaY-1"><img src="https://avatars.githubusercontent.com/u/78962948?s=100" /><br /><sub><b>1RaY-1</b></sub></a></td>
-    <td><a href="https://github.com/adi1090x"><img src="https://avatars.githubusercontent.com/u/26059688?s=100" /><br /><sub><b>Aditya Shakya</b></sub></a></td>
-    <td><a href="https://github.com/AliMilani"><img src="https://avatars.githubusercontent.com/u/59066012?s=100" /><br /><sub><b>Ali Milani</b></sub></a></td>
-    <td><a href="https://github.com/Meht-evaS"><img src="https://avatars.githubusercontent.com/u/57435273?s=100" /><br /><sub><b>AmnesiA</b></sub></a></td>
-    <td><a href="https://github.com/KasRoudra"><img src="https://avatars.githubusercontent.com/u/78908440?s=100" /><br /><sub><b>KasRoudra</b></sub></a></td>
-   <td><a href="https://github.com/MoisesTapia"><img src="https://avatars.githubusercontent.com/u/28166400?s=100" /><br /><sub><b>Moises Tapia</b></sub></a></td>
-  </tr>
-  <tr align="center">
-   <td><a href="https://github.com/E343IO"><img src="https://avatars.githubusercontent.com/u/74646789?s=100" /><br /><sub><b>Mr.Derek</b></sub></a></td>
-    <td><a href="https://github.com/BDhackers009"><img src="https://avatars.githubusercontent.com/u/67186139?s=100" /><br /><sub><b>Mustakim Ahmed</b></sub></a></td>
-    <td><a href="https://github.com/sepp0"><img src="https://avatars.githubusercontent.com/u/36642137?s=100" /><br /><sub><b>sepp0</b></sub></a></td>
-    <td><a href="https://github.com/TripleHat"><img src="https://avatars.githubusercontent.com/u/68332137?s=100" /><br /><sub><b>TripleHat</b></sub></a></td>
-    <td><a href="https://github.com/Yisus7u7"><img src="https://avatars.githubusercontent.com/u/64093255?s=100" /><br /><sub><b>Yisus7u7</b></sub></a></td>
-  </tr>
-<table>
-
-<!-- // -->
