@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=KIMIN+PHISHER;AUTOMATED+PHISHING+TOOL;ADVANCED+%2B+POWERFUL;BY+HTR-TECH" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=48&duration=2500&pause=800&color=F70000&center=true&vCenter=true&width=800&lines=%F0%9F%94%A5+KIMIN+PHISHER+%F0%9F%94%A5;%E2%98%A0%EF%B8%8F+AUTOMATED+PHISHING+TOOL+%E2%98%A0%EF%B8%8F;%F0%9F%92%80+50%2B+TEMPLATES+%F0%9F%92%80;%F0%9F%8C%90+CROSS+PLATFORM+%F0%9F%8C%90;%F0%9F%94%93+BY+KIMIN+LABS+%F0%9F%94%93" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -33,8 +33,8 @@
 ### Linux (Debian/Ubuntu/Kali)
 
 ```bash
-git clone https://github.com/htr-tech/kiminphisher.git
-cd kiminphisher
+git clone https://github.com/kimin-labs/kimin-phisher.git
+cd kimin-phisher
 chmod +x kiminphisher.sh
 sudo ./kiminphisher.sh
 ```
@@ -42,8 +42,8 @@ sudo ./kiminphisher.sh
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/htr-tech/kiminphisher.git
-cd kiminphisher
+git clone https://github.com/kimin-labs/kimin-phisher.git
+cd kimin-phisher
 .\kiminphisher.ps1
 ```
 
@@ -52,8 +52,8 @@ cd kiminphisher
 ```bash
 pkg update && pkg upgrade -y
 pkg install git php curl openssh -y
-git clone https://github.com/htr-tech/kiminphisher.git
-cd kiminphisher
+git clone https://github.com/kimin-labs/kimin-phisher.git
+cd kimin-phisher
 chmod +x kiminphisher.sh
 ./kiminphisher.sh
 ```
@@ -97,7 +97,7 @@ powershell -ExecutionPolicy Bypass -File kiminphisher.ps1
 ## Directory Structure
 
 ```
-kiminphisher/
+kimin-phisher/
 ├── kiminphisher.sh      # Linux/Android launcher
 ├── kiminphisher.ps1     # Windows PowerShell launcher
 ├── Dockerfile            # Docker support
@@ -130,9 +130,9 @@ docker run --rm -it kiminphisher
 
 ## Author
 
-**Tahmid Rayat (htr-tech)**  
-- GitHub: [@htr-tech](https://github.com/htr-tech)  
-- Repository: [kiminphisher](https://github.com/htr-tech/kiminphisher)
+**Kimin Labs**  
+- GitHub: [@kimin-labs](https://github.com/kimin-labs)  
+- Repository: [kimin-phisher](https://github.com/kimin-labs/kimin-phisher)
 
 ---
 
